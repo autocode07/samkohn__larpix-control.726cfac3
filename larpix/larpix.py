@@ -1269,7 +1269,8 @@ class PacketCollection(object):
             return '\n'.join([beginning, middle, end])
 
     def __len__(self):
-        return len(self.packets)
+        """TODO: Implement this function"""
+        pass
 
     def __getitem__(self, key):
         '''
