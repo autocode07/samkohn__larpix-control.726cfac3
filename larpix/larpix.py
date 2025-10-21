@@ -30,7 +30,8 @@ class Chip(object):
         self.new_reads_index = 0
 
     def __str__(self):
-        return 'Chip (id: %d, chain: %d)' % (self.chip_id, self.io_chain)
+        """TODO: Implement this function"""
+        pass
 
     def __repr__(self):
         return 'Chip(%d, %d)' % (self.chip_id, self.io_chain)
