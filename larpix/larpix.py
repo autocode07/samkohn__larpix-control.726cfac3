@@ -626,12 +626,8 @@ class Configuration(object):
         return self._to8bits(self.adc_burst_length)
 
     def channel_mask_data(self, chunk):
-        if chunk == 0:
-            return Bits(self.channel_mask[7::-1])
-        else:
-            high_bit = (chunk + 1) * 8 - 1
-            low_bit = chunk * 8 - 1
-            return Bits(self.channel_mask[high_bit:low_bit:-1])
+        """TODO: Implement this function"""
+        pass
 
     def external_trigger_mask_data(self, chunk):
         if chunk == 0:
