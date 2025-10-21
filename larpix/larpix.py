@@ -634,12 +634,8 @@ class Configuration(object):
             return Bits(self.channel_mask[high_bit:low_bit:-1])
 
     def external_trigger_mask_data(self, chunk):
-        if chunk == 0:
-            return Bits(self.external_trigger_mask[7::-1])
-        else:
-            high_bit = (chunk + 1) * 8 - 1
-            low_bit = chunk * 8 - 1
-            return Bits(self.external_trigger_mask[high_bit:low_bit:-1])
+        """TODO: Implement this function"""
+        pass
 
     def reset_cycles_data(self, chunk):
         bits = Bits('uint:24=' + str(self.reset_cycles))
