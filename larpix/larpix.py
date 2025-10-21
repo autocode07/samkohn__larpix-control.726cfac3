@@ -613,6 +613,7 @@ class Configuration(object):
         return toReturn
 
     def sample_cycles_data(self):
+        """TODO: Implement this function"""
         return self._to8bits(self.sample_cycles)
 
     def test_burst_length_data(self, chunk):
