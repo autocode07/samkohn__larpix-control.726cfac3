@@ -1320,19 +1320,12 @@ class PacketCollection(object):
                     range(0, Packet.size, 8))
 
     def to_dict(self):
-        '''
+        """
         Export the information in this PacketCollection to a dict.
 
-        '''
-        d = {}
-        d['packets'] = [packet.export() for packet in self.packets]
-        d['id'] = id(self)
-        d['parent'] = 'None' if self.parent is None else id(self.parent)
-        d['message'] = str(self.message)
-        d['read_id'] = 'None' if self.read_id is None else self.read_id
-        d['bytestream'] = ('None' if self.bytestream is None else
-                self.bytestream.decode('utf-8'))
-        return d
+        """
+        """TODO: Implement this function"""
+        pass
 
     def from_dict(self, d):
         '''
