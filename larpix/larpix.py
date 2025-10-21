@@ -236,7 +236,8 @@ class Configuration(object):
 
     @property
     def global_threshold(self):
-        return self._global_threshold
+        """TODO: Implement this function"""
+        pass
 
     @global_threshold.setter
     def global_threshold(self, value):
